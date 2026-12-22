@@ -1,0 +1,14 @@
+.vs/
+out/
+build/
+SmartSMS/asm/JWasm*
+SmartSMS/asm/jwasm.rules
+SmartSMS/asm/res2inc.exe
+SmartSMS/asm/Samples/
+SmartSMS/asm/History.txt
+SmartSMS/asm/License.txt
+SmartSMS/asm/Readme.txt
+SmartSMS/asm/VS2010CustomBuildRule.zip
+SmartSMS/asm/SMS_JW.ASM
+SmartSMS/asm/*.OBJ
+SmartSMS/asm/*.DAT

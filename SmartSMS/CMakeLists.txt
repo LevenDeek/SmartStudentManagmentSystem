@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.15)
+project(SmartSMS CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(SmartSMS WIN32 gui/main.cpp)
+target_link_libraries(SmartSMS comctl32)
